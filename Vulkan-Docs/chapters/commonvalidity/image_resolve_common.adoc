@@ -1,0 +1,10 @@
+// Copyright 2020-2026 The Khronos Group Inc.
+//
+// SPDX-License-Identifier: CC-BY-4.0
+
+// Common Valid Usage
+// Common to VkImageResolve* struct
+  * [[VUID-{refpage}-layerCount-08803]]
+    The <<copies-image-subresource-layer-count, layer count>> of
+    pname:srcSubresource and pname:dstSubresource must: match
+// Common Valid Usage
